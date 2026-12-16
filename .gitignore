@@ -1,0 +1,46 @@
+# Runtime state of the elevated input agent
+state/
+*.state
+cmd.json
+res.json
+counter.txt
+
+# Local logs / captures from real runs (may contain personal info)
+logs/
+captures/
+var/
+*.log
+*.raw.png
+*.redacted.before.png
+
+# Browser and credential material must NEVER be committed
+Cookies*
+Login Data*
+Local State*
+cookies*
+hist_copy*
+*.sqlite
+*.db
+*.jsonl
+credentials*
+cred.txt
+
+# Local Python tools / decompilers / temp files (root only; iccd/tools is tracked)
+tools_py/
+/tools/
+__pycache__/
+*.pyc
+*.tmp
+
+# Personal desktop screenshots; only curated, redacted `iccd/assets` are published
+*.png
+*.webp
+!iccd/assets/*.png
+!iccd/assets/*.jpg
+
+# Windows / editors
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+*.swp
