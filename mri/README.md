@@ -14,6 +14,8 @@
 | 脚本结构、已知本机模板坐标、移植限制 | [自动化与移植注意](docs/04-automation-and-portability.md) |
 | 给别的Agent：如何按当前环境生成适配脚本 | [Agent适配提示词](prompts/ADAPT_AND_RUN.md) |
 | 可直接加载的精简Skill | [mri-virtual-lab/SKILL.md](skills/mri-virtual-lab/SKILL.md) |
+| 官方原始指导书（图文） | [`reference/MRI实验指导书.pdf`](reference/MRI实验指导书.pdf) |
+| 官方指导书文字版（便于搜索） | [`reference/MRI实验指导书_文字版.txt`](reference/MRI实验指导书_文字版.txt) |
 
 ## 最重要的一条
 
@@ -72,7 +74,7 @@ mri/
 - 脚本面向 Windows + 指定版本 WinMRIXP 仿真。Python需安装 Pillow；UAC由使用者本人确认。
 - **这是“有参考适配器的Agent模板”，不是无条件跨机器开箱即用。** 当前 `init_new.ps1`、坐标点击、UIA标签框尺寸等仍含参考机器的布局/界面假设；不同DPI、分辨率、显示器原点、软件主题或版本时，应让 Agent 先按 `prompts/ADAPT_AND_RUN.md` 做只读探测与无副作用自检，再生成当前环境profile/适配脚本。
 - 参考答案中的 T1=176.4 ms、T2=50 ms 是当前参考题库/客户端反复核对后的常数；脚本自动填这些已验证常数，**没有在每轮现场重做全部D1/CPMG曲线和原生拟合窗口操作**。若客户端、题库或样品改变，必须按官方指导实际测恢复/衰减曲线并用原生拟合。
-- 本仓库不包含官方PDF/提取全文，避免再分发未确认许可的第三方材料；方法文档为独立总结。
+- 本实验包在 `reference/` 收录官方原始指导书 PDF 与文字版，便于对照原理与原始数据表；版权归原作者，MIT许可不覆盖该指导书，详见 `../reference/` 说明与根目录 `NOTICE.md`。本包自写的方法/复盘文档仍是独立总结，不替代原文。
 
 ## 致谢与声明
 

@@ -15,6 +15,8 @@
 | 官方100分截图、r09最小对照及成绩演化证据 | [验证与证据](docs/05-verification-and-evidence.md) |
 | 可直接加载的专属 Agent Skill | [`skills/qlab-virtual-lab/SKILL.md`](skills/qlab-virtual-lab/SKILL.md) |
 | 让另一个 Agent 适配当前机器 | [`prompts/ADAPT_AND_RUN.md`](prompts/ADAPT_AND_RUN.md) |
+| 官方原始指导书（图文） | [`reference/QLab实验指导书.pdf`](reference/QLab实验指导书.pdf) |
+| 官方指导书文字版（便于搜索） | [`reference/QLab实验指导书_文字版.txt`](reference/QLab实验指导书_文字版.txt) |
 
 ![官方成绩：QLab 100分、耗时4:12:25](assets/score-100-redacted.png)
 
@@ -70,4 +72,4 @@ qlab/
 - 这是特定课程站点、客户端与本题库的**学习、可及性与可复现实验记录**，不是绕过监考或篡改成绩的工具；请只在有权使用的账号/设备上运行，并遵守课程规范。
 - 本包没有一键全自动总驱动：`drag_real_v3.ps1` 和通用输入原语是实测脚本；完整流程在r10由Agent按[完整运行手册](docs/02-full-runbook.md)编排完成。移植到其他分辨率/客户端时需重新标定并先做r09式小范围对照。
 - 本题的干涉与Bell测量数值在当前题库每轮固定。`reference-run-answers.json`是按官方标准答案核对过的参考数据；若教学要求独立完成原始测量、或题库变更，应实际扫角/采集，不能把本表当作真实测量结果。
-- 不包含原始浏览器 Cookie、账号、姓名或官方指导书原件的再分发；导出的操作截图只保留虚拟仪器界面。第三方材料版权与免责声明见仓库根 `NOTICE.md`，本包只做独立摘要。
+- 不含原始浏览器 Cookie、账号或姓名；导出的操作截图只保留虚拟仪器界面。官方原件已单独收录于 `reference/`（文字版为便于搜索的抽取），版权归原作者，MIT许可不覆盖该指导书；自写文档是独立总结，不替代原文。第三方材料版权与免责声明见仓库根 `NOTICE.md`。

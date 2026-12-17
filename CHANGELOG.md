@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.1 — 2026-12-18
+
+- Add `mri/reference/` with the original 37-page MRI experiment guide PDF and its page-marked plain-text extraction.
+- Add `qlab/reference/` with the original 22-page QLab experiment guide PDF and its plain-text extraction.
+- Link both guides from their experiment READMEs/docs and update `NOTICE.md`, copyright-scope notes and publishing checklist accordingly; the guides remain third-party material outside the MIT license.
+
 ## 0.3.0 — 2026-12-18
 
 - Add standalone `qlab/` experiment package for 「量子光学3D虚拟仿真 QLab（3学时）」, kept separate from ICCD and MRI; root README is intentionally unchanged by this package.

@@ -6,7 +6,7 @@
 
 1. **远程仓库地址与可见性**：公开（public）还是校内私有（private）。
 2. **版权归属**：原创代码/文档用 MIT 需保留 `LICENSE`；`NOTICE.md` 说明第三方资料不属于 MIT。
-3. **指导书 PDF 能否公开再分发**：不确定就先从公开版本移除 `iccd/reference/ICCD*.pdf/txt`（README 已注明可换官方链接），只发布自己写的攻略/脱敏截图；不要因为附了 NOTICE 就默认合法。
+3. **指导书 PDF 能否公开再分发**：不确定就先从公开版本移除各实验 `reference/` 下的官方 PDF/文字版（`iccd/reference/ICCD*.pdf/txt`、`mri/reference/MRI*.pdf/txt`、`qlab/reference/QLab*.pdf/txt`；各实验 README 已注明可换官方链接），只发布自己写的攻略/脱敏截图；不要因为附了 NOTICE 就默认合法。
 
 ## 2. 本地预检（在仓库根目录）
 
