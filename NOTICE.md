@@ -17,7 +17,11 @@ MIT licensing of this repository does **not** relicense third-party teaching mat
 
 ## Screenshots
 
-The screenshots in `iccd/assets/` and `mri/assets/` were captured from the local virtual experiment for documentation. Any names, student IDs, accounts or other personal data were removed/covered before publication. The MRI score evidence is tightly cropped to the grade-table header and the single MRI result row; browser chrome, name area, background banner and records of all unrelated experiments are excluded. The logo, UI artwork and instrument images remain the property of their original rights holders.
+The screenshots in `iccd/assets/`, `mri/assets/` and `qlab/assets/` were captured from the local virtual experiment for documentation. Any names, student IDs, accounts or other personal data were removed/covered before publication. The MRI score evidence is tightly cropped to the grade-table header and the single MRI result row. The QLab final-score evidence is tightly cropped to the grade-table header and the single QLab row; the minimal-run report is cropped and has its account/name line covered. Browser chrome, personal fields and unrelated historical rows are not published. The logo, UI artwork and instrument images remain the property of their original rights holders.
+
+## QLab reference material and scope
+
+`qlab/docs/` contains independently written summaries, coordinates, fixed-bank reference values and troubleshooting observations for the QLab virtual experiment. No third-party QLab guide PDF or full extracted text is redistributed. The scripts under `qlab/tools/` use the Windows input APIs on the user's authorized desktop only; they do not read credentials or modify scores. Reference data in `qlab/evidence/` was verified against a 100-point local submission and is not a claim of universal constants or a guarantee of future scores.
 
 ## MRI reference material and scope
 

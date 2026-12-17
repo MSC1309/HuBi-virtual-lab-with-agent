@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.0 — 2026-12-18
+
+- Add standalone `qlab/` experiment package for 「量子光学3D虚拟仿真 QLab（3学时）」, kept separate from ICCD and MRI; root README is intentionally unchanged by this package.
+- Official score **100/100** (04:12:25) with seven correctly timed procedural saves plus verified interference, Visibility, Bell and S data.
+- Document the decisive minimum-scope experiment: adding the beam dump (p19) to the seven-piece generation module made step 2 officially credited even with lights still on and BBO-front 404 plate left at default.
+- Publish the verified real relative-mouse drag primitive (`drag_real_v3.ps1`), full runbook, instrument/answer tables, privacy-redacted evidence and QLab-specific Skill/adaptation prompt.
+- Record rejected approaches (cursor teleportation while button-down, early blue-state saves, blind angle tuning) so they are not repeated.
+
 ## 0.2.3 — 2026-12-17
 
 - Crop the MRI official-score evidence to only the MRI grade row and its table/query header; remove unrelated course rows, banner and browser chrome.

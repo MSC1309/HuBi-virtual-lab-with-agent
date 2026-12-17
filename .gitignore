@@ -38,6 +38,7 @@ __pycache__/
 !iccd/assets/*.png
 !iccd/assets/*.jpg
 !mri/assets/*.png
+!qlab/assets/*.png
 
 # MRI automation runtime output, raw traces and local calibration
 mri/auto_runs/
