@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.2.0 — 2026-12-17
+
+- Add standalone `mri/` experiment package (kept separate from ICCD, with its own docs, tools, evidence, assets, prompt and Skill).
+- Official 核磁成像（3学时） result **100/100** from a fully scripted, unattended Q1–Q8 run (33m15s, 93 native-modulus readings).
+- Add portable `mri/tools/Invoke-MriRound.ps1` orchestrator: reset once → official native GS acquisition → 「采样→显示模数据」numeric time-domain peak → adaptive near-peak sampling → fill/submit current task without a second reset → final confirmation.
+- Add `native_mod_peak.ps1`/`native_mod_amp.py` native time-domain modulus measurement helpers and `run8.ps1 -CurrentTask -AnswerFile`.
+- Add `mri/prompts/ADAPT_AND_RUN.md` and `mri/skills/mri-virtual-lab/` for agents to calibrate/generate a machine-local adapter before use.
+- Document rejected methods (screenshot red/green reconstruction, FFT spectral-peak maximization, measure/reset mismatch) and privacy-redacted official 100 score evidence.
+
 ## 0.1.0 — 2026-12-16
 
 - Initial public-ready release.

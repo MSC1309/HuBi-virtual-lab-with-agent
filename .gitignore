@@ -37,6 +37,12 @@ __pycache__/
 *.webp
 !iccd/assets/*.png
 !iccd/assets/*.jpg
+!mri/assets/*.png
+
+# MRI automation runtime output, raw traces and local calibration
+mri/auto_runs/
+mri/evidence/local/
+mri/tools/__pycache__/
 
 # Windows / editors
 Thumbs.db

@@ -2,7 +2,7 @@
 
 > 用 Agent 操作浏览器和 Windows 桌面，完成「科大奥锐 / USTCORi」类虚拟仿真实验的可复用工作流、脚本与 Skill。
 >
-> **实测案例：湖南大学「增强电荷耦合器件（ICCD）」——官方成绩 100 / 100，14 项评分点全部通过。**
+> **实测案例：湖南大学「增强电荷耦合器件（ICCD）」——官方成绩 100 / 100，14 项评分点全部通过；「核磁成像（3学时）」——原生时域模数据自动测量整轮官方 100 / 100。**
 
 这是一个面向学习者与 Agent 的开放式工作流仓库，不是破解器，也不修改客户端、服务端或成绩数据。所有分数都来自按正常界面流程完成实验后，官方教学系统的真实判分。
 
@@ -76,23 +76,31 @@ ustcori-virtual-lab-agent/
 │  ├─ experiment-README.md           新实验子目录模板
 │  ├─ mapping-and-scoring.md         控件地图 + 评分对照模板
 │  └─ troubleshooting.md             故障排查模板
-└─ iccd/                             ★ 具体实验包：增强电荷耦合器件
-   ├─ README.md                       一页入口（先看这里）
-   ├─ docs/
-   │  ├─ 01-overview.md               实验概览与评分结构
-   │  ├─ 02-principles-and-instruments.md
-   │  ├─ 03-full-runbook.md           从启动到交卷的逐项步骤
-   │  ├─ 04-controls-and-coordinates.md
-   │  ├─ 05-perfect-score.md          ★ 14 项满分攻略
-   │  ├─ 06-troubleshooting.md
-   │  ├─ 07-from-80-to-100.md         两次实跑复盘：旧结论哪里错了
-   │  └─ 08-verification-and-evidence.md
-   ├─ reference/
-   │  ├─ ICCD实验指导书.pdf            原始指导书（第三方资料，见 NOTICE）
-   │  └─ ICCD实验指导书_文字版.txt      便于检索的抽取文本
-   ├─ assets/                         已脱敏的操作截图与官方成绩截图
-   ├─ tools/                          ICCD 实跑用过的提权检查工具
-   └─ skills/iccd-virtual-lab/         ICCD 专属 Skill（可与通用 Skill 一起安装）
+├─ iccd/                             ★ 具体实验包：增强电荷耦合器件
+│  ├─ README.md                       一页入口（先看这里）
+│  ├─ docs/
+│  │  ├─ 01-overview.md               实验概览与评分结构
+│  │  ├─ 02-principles-and-instruments.md
+│  │  ├─ 03-full-runbook.md           从启动到交卷的逐项步骤
+│  │  ├─ 04-controls-and-coordinates.md
+│  │  ├─ 05-perfect-score.md          ★ 14 项满分攻略
+│  │  ├─ 06-troubleshooting.md
+│  │  ├─ 07-from-80-to-100.md         两次实跑复盘：旧结论哪里错了
+│  │  └─ 08-verification-and-evidence.md
+│  ├─ reference/
+│  │  ├─ ICCD实验指导书.pdf            原始指导书（第三方资料，见 NOTICE）
+│  │  └─ ICCD实验指导书_文字版.txt      便于检索的抽取文本
+│  ├─ assets/                         已脱敏的操作截图与官方成绩截图
+│  ├─ tools/                          ICCD 实跑用过的提权检查工具
+│  └─ skills/iccd-virtual-lab/         ICCD 专属 Skill（可与通用 Skill 一起安装）
+└─ mri/                              ★ 具体实验包：核磁成像（3学时）
+   ├─ README.md                       入口、一键运行、边界
+   ├─ docs/                           官方方法/评分、测量复盘、100分证据、移植边界
+   ├─ prompts/ADAPT_AND_RUN.md        让其他Agent按当前环境生成适配脚本的提示词
+   ├─ tools/                          原生GS→显示模数据→峰值→当前题提交自动化脚本
+   ├─ evidence/                       参考运行的答案JSON与93次原生读数CSV
+   ├─ assets/score-100-redacted.png   脱敏官方100分截图
+   └─ skills/mri-virtual-lab/         MRI专属Skill（可单独安装）
 ```
 
 ---
@@ -101,7 +109,7 @@ ustcori-virtual-lab-agent/
 
 ### 4.1 安装 Skill
 
-DeepSeek Harness 会从用户目录的 `skills` 中发现 Skill。复制两个目录即可（路径按你的环境替换）：
+DeepSeek Harness 会从用户目录的 `skills` 中发现 Skill。按需复制三个目录（路径按你的环境替换；也可只装要做实验的专属 Skill 及其通用依赖）：
 
 ```powershell
 $repo = "C:\path\to\ustcori-virtual-lab-agent"
@@ -109,12 +117,14 @@ $dst  = "$env:USERPROFILE\.dsh\skills"
 New-Item -ItemType Directory -Force -Path $dst | Out-Null
 Copy-Item "$repo\skills\ustcori-virtual-lab" $dst -Recurse -Force
 Copy-Item "$repo\iccd\skills\iccd-virtual-lab" $dst -Recurse -Force
+Copy-Item "$repo\mri\skills\mri-virtual-lab" $dst -Recurse -Force
 ```
 
 下一次会话中：
 
 - 任何 USTCORI 虚拟实验：加载 `ustcori-virtual-lab`。
 - 做 ICCD 时：同时加载 `iccd-virtual-lab`。
+- 做核磁成像时：同时加载 `mri-virtual-lab`；新机器先按该实验的 `prompts/ADAPT_AND_RUN.md` 探测/适配。
 
 > 其他 Agent 框架如果支持 `SKILL.md` / Markdown 指令，可直接把这两个目录作为项目级 prompt/skill 使用；核心内容是纯 Markdown。
 
@@ -123,6 +133,10 @@ Copy-Item "$repo\iccd\skills\iccd-virtual-lab" $dst -Recurse -Force
 示例（中文自然语言即可）：
 
 > 用浏览器进入我的虚拟仿真实验课程，完成 ICCD 实验并争取满分，结束后交卷并从官方成绩页查看逐项结果。先阅读仓库里两个 SKILL.md 以及 iccd/docs 下的运行手册；不要修改任何考试或服务端数据。
+
+核磁成像的Agent任务示例：
+
+> 阅读 `mri/skills/mri-virtual-lab/SKILL.md` 和 `mri/prompts/ADAPT_AND_RUN.md`。先只读检查当前Windows/DPI/窗口与控件是否符合参考模板；不符合就生成当前环境profile/适配层并做无副作用自检。然后按官方原生「采样→显示模数据」路线，在同一次重置与提交之间完成测量，运行完整实验并核对官方成绩。不要沿用参考答案的随机项。
 
 Agent 应当先读文档、核对当前屏幕，再操作；遇到提示先读提示，不得盲目重复点击。
 
@@ -169,6 +183,12 @@ Agent 应当先读文档、核对当前屏幕，再操作；遇到提示先读�
 ---
 
 ## 7. 实测结果（已脱敏）
+
+### 核磁成像（2026-12-17）
+
+`mri/tools/Invoke-MriRound.ps1` 无人值守完成 Q1–Q8：官方成绩页 **100 / 100**，单轮脚本运行约 **33分15秒**，93次原生时域模数据读数。方法关键是用官方「显示模数据」时域峰值而非FFT谱峰高度，并在同一题状态内测量并提交。详见 [mri/README.md](mri/README.md)、[验证证据](mri/docs/03-verification-and-evidence.md) 与 [脱敏官方100分截图](mri/assets/score-100-redacted.png)。
+
+### ICCD（2026-12-15）
 
 官方「查看实验数据」：总分 100，本题得分 100；第 2 项「打开各设备电源开关」、第 12 项「关闭所有仪器电源开关」均由第一轮的「未完成」变为「已完成」。14 项全部一致。
 

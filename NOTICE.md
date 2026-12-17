@@ -17,7 +17,11 @@ MIT licensing of this repository does **not** relicense third-party teaching mat
 
 ## Screenshots
 
-The screenshots in `iccd/assets/` were captured from the local virtual experiment for documentation. Any names, student IDs, accounts or other personal data were removed/covered before publication. The logo, UI artwork and instrument images remain the property of their original rights holders.
+The screenshots in `iccd/assets/` and `mri/assets/` were captured from the local virtual experiment for documentation. Any names, student IDs, accounts or other personal data were removed/covered before publication. The MRI overall-score evidence additionally has browser chrome cropped away and its welcome/name area masked. The logo, UI artwork and instrument images remain the property of their original rights holders.
+
+## MRI reference material and scope
+
+`mri/docs/` contains independently written summaries of the official instructions and observed behavior; no third-party MRI guide PDF or full extracted text is redistributed in `mri/reference/`. The reference run's answer JSON and measurement CSV under `mri/evidence/` contain no account identifiers or browser data. T1/T2 constants in the reference automation were verified for this client/task bank; other versions must perform the native fitting procedures themselves.
 
 ## Trademarks
 
