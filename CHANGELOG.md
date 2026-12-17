@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.1 — 2026-12-17
+
+- Replace the root README with a human-friendly onboarding guide (DSH setup, permissions, Computer Use plugin prerequisites, and first-run steps).
+- Move the detailed technical/maintainer README to `docs/project-guide.md` and fix its relative links.
+- Add direct navigation to the ICCD and MRI experiment packages, skills, changelog and detailed reference.
+
 ## 0.2.0 — 2026-12-17
 
 - Add standalone `mri/` experiment package (kept separate from ICCD, with its own docs, tools, evidence, assets, prompt and Skill).
