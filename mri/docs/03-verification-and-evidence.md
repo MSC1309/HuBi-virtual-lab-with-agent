@@ -42,7 +42,7 @@
 
 ## 3. 证据文件
 
-- 官方总成绩页（已遮挡右上欢迎区姓名）：[score-100-redacted.png](../assets/score-100-redacted.png)
+- 官方成绩页核磁成像记录专用裁剪：只保留成绩查询表头与「核磁成像（3学时）」那一行（100分），已裁去浏览器栏、姓名区、宣传横幅底部和其他所有无关实验记录：[score-100-redacted.png](../assets/score-100-redacted.png)
 - 本轮93次逐条原生读数：[reference-run-measurements.csv](../evidence/reference-run-measurements.csv)
 - 本轮实际填入的 JSON：[reference-run-answers.json](../evidence/reference-run-answers.json)
 - 自动化总脚本：[Invoke-MriRound.ps1](../tools/Invoke-MriRound.ps1)

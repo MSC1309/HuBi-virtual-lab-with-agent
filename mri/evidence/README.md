@@ -10,5 +10,7 @@ cookies or local machine paths.
   (`task,param,value,peak,run,time`). Values are software-display amplitudes,
   not normalized scores and not transferable random answers.
 
-The redacted official overall-score screenshot is at
-`../assets/score-100-redacted.png`.
+The redacted official-score evidence at `../assets/score-100-redacted.png`
+is tightly cropped to the grade table header and the single MRI row
+(`核磁成像（3学时）`, 100); unrelated experiments and browser chrome are
+not present.

@@ -64,7 +64,7 @@ mri/
 ├─ evidence/
 │  ├─ reference-run-answers.json
 │  └─ reference-run-measurements.csv
-└─ assets/score-100-redacted.png   # 脱敏官方成绩证据（裁去浏览器栏、遮住姓名区）
+└─ assets/score-100-redacted.png   # 仅保留核磁成像成绩行的脱敏官方100分截图
 ```
 
 ## 已知边界（请先读）

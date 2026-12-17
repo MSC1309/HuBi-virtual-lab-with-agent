@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.3 — 2026-12-17
+
+- Crop the MRI official-score evidence to only the MRI grade row and its table/query header; remove unrelated course rows, banner and browser chrome.
+- Clarify screenshot scope in the MRI README, evidence notes and third-party notice.
+
 ## 0.2.2 — 2026-12-17
 
 - Commit the user's hand-edited README onboarding instructions verbatim.
