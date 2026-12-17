@@ -50,7 +50,7 @@
 ## 3. 仓库结构
 
 ```text
-ustcori-virtual-lab-agent/
+HuBi-virtual-lab-with-agent/
 ├─ README.md                         你在这里
 ├─ LICENSE                           MIT（原创代码与文档）
 ├─ NOTICE.md                         第三方教材/商标说明
@@ -114,7 +114,7 @@ ustcori-virtual-lab-agent/
 DeepSeek Harness 会从用户目录的 `skills` 中发现 Skill。按需复制三个目录（路径按你的环境替换；也可只装要做实验的专属 Skill 及其通用依赖）：
 
 ```powershell
-$repo = "C:\path\to\ustcori-virtual-lab-agent"
+$repo = "C:\path\to\HuBi-virtual-lab-with-agent"
 $dst  = "$env:USERPROFILE\.dsh\skills"
 New-Item -ItemType Directory -Force -Path $dst | Out-Null
 Copy-Item "$repo\skills\ustcori-virtual-lab" $dst -Recurse -Force

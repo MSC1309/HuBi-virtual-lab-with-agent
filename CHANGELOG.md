@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.2 — 2026-12-17
+
+- Commit the user's hand-edited README onboarding instructions verbatim.
+- Rename the repository folder to `HuBi-virtual-lab-with-agent` and update repository-name references in maintainer docs/getting-started examples.
+
 ## 0.2.1 — 2026-12-17
 
 - Replace the root README with a human-friendly onboarding guide (DSH setup, permissions, Computer Use plugin prerequisites, and first-run steps).

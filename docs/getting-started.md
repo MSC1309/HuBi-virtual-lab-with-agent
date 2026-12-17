@@ -16,8 +16,8 @@
 ## 2. 获取与安装 Skill
 
 ```powershell
-git clone https://example.invalid/your-account/ustcori-virtual-lab-agent.git
-$repo = ".\ustcori-virtual-lab-agent"
+git clone https://example.invalid/your-account/HuBi-virtual-lab-with-agent.git
+$repo = ".\HuBi-virtual-lab-with-agent"
 $dst  = "$env:USERPROFILE\.dsh\skills"
 New-Item -ItemType Directory -Force -Path $dst | Out-Null
 Copy-Item "$repo\skills\ustcori-virtual-lab" $dst -Recurse -Force
